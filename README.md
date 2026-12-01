@@ -31,5 +31,5 @@ RH-NetOps dirancang untuk membantu pencatatan operasional infrastruktur jaringan
 
 1. **Clone repositori**
    ```bash
-   git clone [https://github.com/daudregenb/RH-NetOps.git](https://github.com/daudregenb/RH-NetOps.git)
+   git clone [https://github.com/daudregenbawole/RH-NetOps.git](https://github.com/daudregenbawole/RH-NetOps.git)
    cd RH-NetOps
